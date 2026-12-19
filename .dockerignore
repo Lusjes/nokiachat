@@ -1,0 +1,11 @@
+research/
+docs/
+deploy/
+app/uploads/
+app/visit.log
+app/probe_headers.log
+app/__pycache__/
+app/llm.key
+app/set-key.ps1
+app/selftest.py
+*.pyc
